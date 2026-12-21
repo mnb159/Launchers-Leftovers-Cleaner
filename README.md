@@ -45,9 +45,13 @@ New forks come out all the time, so it may miss some. If yours is missing, open 
 
 It only deletes cache files, and only after you type `YES`. It does not delete your saves, settings, mods or games. If a runner is open, it asks you to close it first.
 
-Deleted files do not go to the Recycle Bin, so read the list before you confirm.
+> [!CAUTION]
+> $\Large\color{red}{\textsf{Deleted files do not go to the Recycle Bin,}}$<br>
+> $\Large\color{red}{\textsf{so read the list before you confirm.}}$
+>
+> $\Large\color{red}{\textsf{Back up your saves before you clear.}}$
 
-Back up your saves before you clear. Some recomps can only be found through their cache folder, so the script may not find their saves later. To restore a backup, copy the files back yourself. The `backup-list.csv` file in each backup shows where they came from.
+Some recomps can only be found through their cache folder, so the script may not find their saves later. To restore a backup, copy the files back yourself. The `backup-list.csv` file in each backup shows where they came from.
 
 Windows may warn you about the files because they are not signed. You can open both in Notepad and read them first.
 
